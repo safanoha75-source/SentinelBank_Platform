@@ -1,0 +1,6 @@
+Transaction_Type,Total_Rows,Share_Pct,Fraud_Rows,Fraud_Rate_Pct,Mean_Amt_Normal,Mean_Amt_Fraud,Emptied_Normal_Pct,Emptied_Fraud_Pct,OrigMismatch_Normal_Pct,OrigMismatch_Fraud_Pct,DestMismatch_Normal_Pct,DestMismatch_Fraud_Pct
+CASH_OUT,2237500,35.17,4116,0.184,173917.16,1455102.59,42.78,99.08,89.16,0.58,22.7,13.24
+PAYMENT,2151495,33.81,0,0.0,13057.6,,15.19,,54.19,,100.0,
+CASH_IN,1399284,21.99,0,0.0,168920.24,,0.0,,100.0,,100.0,
+TRANSFER,532909,8.38,4097,0.7688,906229.01,1480891.67,42.5,96.02,96.21,0.51,22.07,99.95
+DEBIT,41432,0.65,0,0.0,5483.67,,13.58,,30.08,,23.25,

@@ -1,0 +1,200 @@
+{
+  "domain": "SQLI",
+  "source_file": "D:\\SentinelBank_Platform\\data\\raw\\sqli\\SQLI_Dataset.csv",
+  "raw_sha256": "47c62d0e4feddaa56132ce459cf5bbc8d170427212b01208ab784fce0d21ed03",
+  "contains_raw_query_text": false,
+  "limitation_note": "Dataset provides 18 pre-engineered numeric features only. Production scoring on raw HTTP/SQL strings requires a validated feature-extraction service reproducing these exact 18 definitions.",
+  "feature_count": 18,
+  "columns": [
+    {
+      "raw_column": "no_letter",
+      "clean_column": "no_letter",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 159,
+      "description": "Count of alphabetic characters in the SQL query"
+    },
+    {
+      "raw_column": "no_digit",
+      "clean_column": "no_digit",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 72,
+      "description": "Count of numeric digit characters in the SQL query"
+    },
+    {
+      "raw_column": "no_special _char",
+      "clean_column": "no_special_char",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 63,
+      "description": "Count of special non-alphanumeric symbols"
+    },
+    {
+      "raw_column": "no_keyword",
+      "clean_column": "no_keyword",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 21,
+      "description": "Count of SQL reserved keywords detected"
+    },
+    {
+      "raw_column": "length",
+      "clean_column": "query_length",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 264,
+      "description": "Total character length of the SQL query string"
+    },
+    {
+      "raw_column": "entropy",
+      "clean_column": "query_entropy",
+      "role": "engineered_numeric_feature",
+      "dtype": "float64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 21899,
+      "description": "Shannon entropy measuring character randomness/complexity"
+    },
+    {
+      "raw_column": "no_semicolon",
+      "clean_column": "no_semicolon",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 2,
+      "description": "Count of semicolon (;) statement terminators"
+    },
+    {
+      "raw_column": "no_single_ qout",
+      "clean_column": "no_single_quote",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 14,
+      "description": "Count of single quotation marks (')"
+    },
+    {
+      "raw_column": "no_double_ qout",
+      "clean_column": "no_double_quote",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 10,
+      "description": "Count of double quotation marks (\")"
+    },
+    {
+      "raw_column": "no_percentage",
+      "clean_column": "no_percentage",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 8,
+      "description": "Count of percentage (%) wildcard characters"
+    },
+    {
+      "raw_column": "whit_ space",
+      "clean_column": "no_whitespace",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 77,
+      "description": "Count of whitespace characters"
+    },
+    {
+      "raw_column": "no_punctuation",
+      "clean_column": "no_punctuation",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 28,
+      "description": "Count of punctuation symbols"
+    },
+    {
+      "raw_column": "no_logical _operat",
+      "clean_column": "no_logical_operator",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 9,
+      "description": "Count of SQL logical operators"
+    },
+    {
+      "raw_column": "no_operat",
+      "clean_column": "no_operator",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 20,
+      "description": "Count of comparison/arithmetic operators"
+    },
+    {
+      "raw_column": "no_or",
+      "clean_column": "no_or",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 9,
+      "description": "Count of OR keyword occurrences (classic tautology signal)"
+    },
+    {
+      "raw_column": "no_and",
+      "clean_column": "no_and",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 6,
+      "description": "Count of AND keyword occurrences"
+    },
+    {
+      "raw_column": "no_comment",
+      "clean_column": "no_comment",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 2,
+      "description": "Count of SQL comment delimiters (--, /*, #)"
+    },
+    {
+      "raw_column": "no_null Value in the SQL Query",
+      "clean_column": "no_null_value",
+      "role": "engineered_numeric_feature",
+      "dtype": "int64",
+      "renamed": true,
+      "missing_count": 0,
+      "nunique": 11,
+      "description": "Count of NULL keyword/value occurrences"
+    },
+    {
+      "raw_column": "label",
+      "clean_column": "label",
+      "role": "target",
+      "dtype": "int8",
+      "renamed": false,
+      "missing_count": 0,
+      "nunique": 2,
+      "description": "Binary target: 0 = Normal query, 1 = Malicious SQL Injection"
+    }
+  ]
+}

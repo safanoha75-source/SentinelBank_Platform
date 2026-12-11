@@ -1,0 +1,4 @@
+Partition,Windows,Share_Pct,Normal_Windows,Attack_Windows,Attack_Rate_Pct,Unique_Classes
+Train,3791,63.99,576,3215,84.81,16
+Validation,948,16.0,144,804,84.81,16
+Final Test,1185,20.0,180,1005,84.81,16

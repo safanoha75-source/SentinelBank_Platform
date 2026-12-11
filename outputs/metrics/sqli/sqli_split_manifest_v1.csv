@@ -1,0 +1,4 @@
+Split,Rows,Row_Pct,Unique_Signatures,Normal_Rows,Malicious_Rows,Malicious_Pct,Conflict_Rows
+Train,30376,64.0,21137,16511,13865,45.64,814
+Validation,7594,16.0,5276,4128,3466,45.64,101
+Final Test,9493,20.0,6606,5160,4333,45.64,92

@@ -1,0 +1,240 @@
+{
+  "domain": "PAYSIM",
+  "created_at_utc": "2026-12-07T11:16:40.779672+00:00",
+  "raw_csv_path": "D:\\SentinelBank_Platform\\data\\raw\\paysim\\PS_20174392719_1491204439457_log.csv",
+  "raw_sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+  "seed": 42,
+  "rows_total": 6362620,
+  "total_fraud": 8213,
+  "total_normal": 6354407,
+  "overall_fraud_rate_pct": 0.1291,
+  "missing_cells": 0,
+  "negative_amounts": 0,
+  "isFlaggedFraud_count": 16,
+  "isFlaggedFraud_tp": 16,
+  "split_boundaries": {
+    "train_max_step": 520,
+    "val_min_step": 521,
+    "val_max_step": 631,
+    "test_min_step": 632
+  },
+  "chronological_splits": [
+    {
+      "Split": "Train (1-520)",
+      "Rows": 6082007,
+      "Row_Share_Pct": 95.59,
+      "Normal_Rows": 6076226,
+      "Fraud_Rows": 5781,
+      "Fraud_Rate_Pct": 0.0951
+    },
+    {
+      "Split": "Validation (521-631)",
+      "Rows": 191147,
+      "Row_Share_Pct": 3.0,
+      "Normal_Rows": 189967,
+      "Fraud_Rows": 1180,
+      "Fraud_Rate_Pct": 0.6173
+    },
+    {
+      "Split": "Final Test (632-743)",
+      "Rows": 89466,
+      "Row_Share_Pct": 1.41,
+      "Normal_Rows": 88214,
+      "Fraud_Rows": 1252,
+      "Fraud_Rate_Pct": 1.3994
+    }
+  ],
+  "type_and_hypotheses": [
+    {
+      "Transaction_Type": "CASH_OUT",
+      "Total_Rows": 2237500,
+      "Share_Pct": 35.17,
+      "Fraud_Rows": 4116,
+      "Fraud_Rate_Pct": 0.184,
+      "Mean_Amt_Normal": 173917.16,
+      "Mean_Amt_Fraud": 1455102.59,
+      "Emptied_Normal_Pct": 42.78,
+      "Emptied_Fraud_Pct": 99.08,
+      "OrigMismatch_Normal_Pct": 89.16,
+      "OrigMismatch_Fraud_Pct": 0.58,
+      "DestMismatch_Normal_Pct": 22.7,
+      "DestMismatch_Fraud_Pct": 13.24
+    },
+    {
+      "Transaction_Type": "PAYMENT",
+      "Total_Rows": 2151495,
+      "Share_Pct": 33.81,
+      "Fraud_Rows": 0,
+      "Fraud_Rate_Pct": 0.0,
+      "Mean_Amt_Normal": 13057.6,
+      "Mean_Amt_Fraud": NaN,
+      "Emptied_Normal_Pct": 15.19,
+      "Emptied_Fraud_Pct": NaN,
+      "OrigMismatch_Normal_Pct": 54.19,
+      "OrigMismatch_Fraud_Pct": NaN,
+      "DestMismatch_Normal_Pct": 100.0,
+      "DestMismatch_Fraud_Pct": NaN
+    },
+    {
+      "Transaction_Type": "CASH_IN",
+      "Total_Rows": 1399284,
+      "Share_Pct": 21.99,
+      "Fraud_Rows": 0,
+      "Fraud_Rate_Pct": 0.0,
+      "Mean_Amt_Normal": 168920.24,
+      "Mean_Amt_Fraud": NaN,
+      "Emptied_Normal_Pct": 0.0,
+      "Emptied_Fraud_Pct": NaN,
+      "OrigMismatch_Normal_Pct": 100.0,
+      "OrigMismatch_Fraud_Pct": NaN,
+      "DestMismatch_Normal_Pct": 100.0,
+      "DestMismatch_Fraud_Pct": NaN
+    },
+    {
+      "Transaction_Type": "TRANSFER",
+      "Total_Rows": 532909,
+      "Share_Pct": 8.38,
+      "Fraud_Rows": 4097,
+      "Fraud_Rate_Pct": 0.7688,
+      "Mean_Amt_Normal": 906229.01,
+      "Mean_Amt_Fraud": 1480891.67,
+      "Emptied_Normal_Pct": 42.5,
+      "Emptied_Fraud_Pct": 96.02,
+      "OrigMismatch_Normal_Pct": 96.21,
+      "OrigMismatch_Fraud_Pct": 0.51,
+      "DestMismatch_Normal_Pct": 22.07,
+      "DestMismatch_Fraud_Pct": 99.95
+    },
+    {
+      "Transaction_Type": "DEBIT",
+      "Total_Rows": 41432,
+      "Share_Pct": 0.65,
+      "Fraud_Rows": 0,
+      "Fraud_Rate_Pct": 0.0,
+      "Mean_Amt_Normal": 5483.67,
+      "Mean_Amt_Fraud": NaN,
+      "Emptied_Normal_Pct": 13.58,
+      "Emptied_Fraud_Pct": NaN,
+      "OrigMismatch_Normal_Pct": 30.08,
+      "OrigMismatch_Fraud_Pct": NaN,
+      "DestMismatch_Normal_Pct": 23.25,
+      "DestMismatch_Fraud_Pct": NaN
+    }
+  ],
+  "iqr_outlier_profile": [
+    {
+      "Raw_Column": "amount",
+      "Q1": 14692.56,
+      "Median": 86773.53,
+      "Q3": 230461.68,
+      "IQR_Outlier_Pct": 7.48
+    },
+    {
+      "Raw_Column": "oldbalanceOrg",
+      "Q1": 0.0,
+      "Median": 20031.0,
+      "Q3": 161065.5,
+      "IQR_Outlier_Pct": 17.58
+    },
+    {
+      "Raw_Column": "newbalanceOrig",
+      "Q1": 0.0,
+      "Median": 0.0,
+      "Q3": 112599.49,
+      "IQR_Outlier_Pct": 17.33
+    },
+    {
+      "Raw_Column": "oldbalanceDest",
+      "Q1": 0.0,
+      "Median": 98351.67,
+      "Q3": 878474.47,
+      "IQR_Outlier_Pct": 12.69
+    },
+    {
+      "Raw_Column": "newbalanceDest",
+      "Q1": 0.0,
+      "Median": 201416.83,
+      "Q3": 1111761.13,
+      "IQR_Outlier_Pct": 11.77
+    }
+  ],
+  "feature_contracts": {
+    "no_balance_6": {
+      "timing_stage": "Ablation (No Balance Reference)",
+      "uses_post_tx_balances": false,
+      "feature_count": 6,
+      "features": [
+        "log_amount",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Scientific ablation proving amount + transaction type alone are insufficient."
+    },
+    "sender_10": {
+      "timing_stage": "During Transaction \u2014 Inter-Bank (Before Money Leaves)",
+      "uses_post_tx_balances": false,
+      "feature_count": 10,
+      "features": [
+        "log_amount",
+        "log_oldbalanceOrg",
+        "orig_balance_zero",
+        "log_amount_to_orig_balance_ratio",
+        "amount_ge_oldbalance_org",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Leakage-free real-time blocking for transfers to external banks (sender balance only)."
+    },
+    "pre_tx_13": {
+      "timing_stage": "During Transaction \u2014 Intra-Bank (Before Money Leaves)",
+      "uses_post_tx_balances": false,
+      "feature_count": 13,
+      "features": [
+        "log_amount",
+        "log_oldbalanceOrg",
+        "orig_balance_zero",
+        "log_amount_to_orig_balance_ratio",
+        "amount_ge_oldbalance_org",
+        "log_oldbalanceDest",
+        "dest_balance_zero",
+        "log_amount_to_dest_balance_ratio",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Leakage-free real-time blocking for internal same-bank transfers (+3 receiver old-balance signals)."
+    },
+    "post_tx_11": {
+      "timing_stage": "After Transaction \u2014 Post-Settlement Ledger Audit",
+      "uses_post_tx_balances": true,
+      "feature_count": 11,
+      "features": [
+        "log_amount",
+        "orig_balance_emptied",
+        "orig_balance_error_signed_log",
+        "dest_balance_error_signed_log",
+        "orig_balance_mismatch",
+        "dest_balance_mismatch",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Post-settlement ledger reconciliation audit to freeze suspicious receiver accounts."
+    }
+  },
+  "figures": {
+    "type_and_drift": "D:\\SentinelBank_Platform\\outputs\\figures\\paysim\\01_paysim_type_and_temporal_drift.png",
+    "hypotheses_h1_h4": "D:\\SentinelBank_Platform\\outputs\\figures\\paysim\\02_paysim_hypotheses_h1_h4.png",
+    "iqr_and_spearman": "D:\\SentinelBank_Platform\\outputs\\figures\\paysim\\03_paysim_iqr_and_spearman.png"
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "domain": "NETWORK",
+  "dataset": "LSNM2024",
+  "model_version": "lsnm2024_v1",
+  "raw_sha256": "f8213ac5df47370137b17e9027e10a8b18a52984724ceaa0ccb97b668e5eb254",
+  "window_size": 100,
+  "final_test_windows": 1185,
+  "final_test_attacks": 1005,
+  "reload_parity": "PASSED",
+  "binary_validation_leaderboard": [
+    {
+      "Threshold": 0.5391314311137592,
+      "Accuracy": 1.0,
+      "Balanced_Acc": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "Specificity": 1.0,
+      "FPR": 0.0,
+      "F1": 1.0,
+      "PR_AUC": 1.0,
+      "ROC_AUC": 1.0,
+      "TN": 144,
+      "FP": 0,
+      "FN": 0,
+      "TP": 804,
+      "Model": "RandomForest",
+      "Fit_Sec": 0.846
+    },
+    {
+      "Threshold": 0.24455736490199773,
+      "Accuracy": 1.0,
+      "Balanced_Acc": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "Specificity": 1.0,
+      "FPR": 0.0,
+      "F1": 1.0,
+      "PR_AUC": 1.0,
+      "ROC_AUC": 1.0,
+      "TN": 144,
+      "FP": 0,
+      "FN": 0,
+      "TP": 804,
+      "Model": "ExtraTrees",
+      "Fit_Sec": 0.43
+    },
+    {
+      "Threshold": 0.3624590280229531,
+      "Accuracy": 0.9978902953586498,
+      "Balanced_Acc": 0.9930555555555556,
+      "Precision": 0.9975186104218362,
+      "Recall": 1.0,
+      "Specificity": 0.9861111111111112,
+      "FPR": 0.013888888888888888,
+      "F1": 0.9987577639751553,
+      "PR_AUC": 0.9999907295723669,
+      "ROC_AUC": 0.999948175787728,
+      "TN": 142,
+      "FP": 2,
+      "FN": 0,
+      "TP": 804,
+      "Model": "LightGBM_Binary",
+      "Fit_Sec": 0.215
+    },
+    {
+      "Threshold": 0.2024337649345398,
+      "Accuracy": 0.9483122362869199,
+      "Balanced_Acc": 0.8669154228855722,
+      "Precision": 0.9564691656590084,
+      "Recall": 0.9838308457711443,
+      "Specificity": 0.75,
+      "FPR": 0.25,
+      "F1": 0.9699570815450643,
+      "PR_AUC": 0.9968876483699103,
+      "ROC_AUC": 0.982466141514649,
+      "TN": 108,
+      "FP": 36,
+      "FN": 13,
+      "TP": 791,
+      "Model": "LogisticRegression",
+      "Fit_Sec": 0.724
+    },
+    {
+      "Threshold": 0.5,
+      "Accuracy": 0.8481012658227848,
+      "Balanced_Acc": 0.5,
+      "Precision": 0.8481012658227848,
+      "Recall": 1.0,
+      "Specificity": 0.0,
+      "FPR": 1.0,
+      "F1": 0.9178082191780822,
+      "PR_AUC": 0.8481012658227848,
+      "ROC_AUC": 0.5,
+      "TN": 0,
+      "FP": 144,
+      "FN": 0,
+      "TP": 804,
+      "Model": "DummyPrior",
+      "Fit_Sec": 0.031
+    }
+  ],
+  "binary_champion": {
+    "name": "RandomForest",
+    "frozen_max_f1_threshold": 0.5391314311137592,
+    "frozen_low_fpr_threshold": 0.5391314311137592,
+    "final_test_max_f1_metrics": {
+      "Threshold": 0.5391314311137592,
+      "Accuracy": 0.9983122362869198,
+      "Balanced_Acc": 0.9967247097844113,
+      "Precision": 0.9990049751243781,
+      "Recall": 0.9990049751243781,
+      "Specificity": 0.9944444444444445,
+      "FPR": 0.005555555555555556,
+      "F1": 0.9990049751243781,
+      "PR_AUC": 0.9999970297745302,
+      "ROC_AUC": 0.999983416252073,
+      "TN": 179,
+      "FP": 1,
+      "FN": 1,
+      "TP": 1004,
+      "Infer_ms_per_window": 0.10101
+    },
+    "final_test_low_fpr_metrics": {
+      "Threshold": 0.5391314311137592,
+      "Accuracy": 0.9983122362869198,
+      "Balanced_Acc": 0.9967247097844113,
+      "Precision": 0.9990049751243781,
+      "Recall": 0.9990049751243781,
+      "Specificity": 0.9944444444444445,
+      "FPR": 0.005555555555555556,
+      "F1": 0.9990049751243781,
+      "PR_AUC": 0.9999970297745302,
+      "ROC_AUC": 0.999983416252073,
+      "TN": 179,
+      "FP": 1,
+      "FN": 1,
+      "TP": 1004
+    }
+  },
+  "multiclass_model": {
+    "name": "LightGBM_Multiclass",
+    "classes": [
+      "Normal",
+      "DDoS-ICMP",
+      "DDoS-RAW",
+      "DDoS-UDP",
+      "DoS",
+      "Exploiting-FTP",
+      "FTP-Brute-Force",
+      "Fuzzing",
+      "ICMP-Flood",
+      "MITM-ARP-Spoofing",
+      "Port-Scanning",
+      "Remote-Code-Execution",
+      "SQL-Injection",
+      "SSH-Brute-Force",
+      "SYN-Flood",
+      "XSS"
+    ],
+    "validation_macro_f1": 0.9939330276144192,
+    "final_test_accuracy": 0.9949367088607595,
+    "final_test_macro_f1": 0.9954774749893149,
+    "final_test_weighted_f1": 0.9949249627706962
+  },
+  "per_class_final_test": [
+    {
+      "Attack_Class": "Normal",
+      "Precision": 0.9944444444444445,
+      "Recall": 0.9944444444444445,
+      "F1": 0.9944444444444445,
+      "Support": 180.0
+    },
+    {
+      "Attack_Class": "DDoS-ICMP",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "DDoS-RAW",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "DDoS-UDP",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "DoS",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "Exploiting-FTP",
+      "Precision": 0.9917355371900827,
+      "Recall": 1.0,
+      "F1": 0.995850622406639,
+      "Support": 120.0
+    },
+    {
+      "Attack_Class": "FTP-Brute-Force",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "Fuzzing",
+      "Precision": 1.0,
+      "Recall": 0.9666666666666667,
+      "F1": 0.9830508474576272,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "ICMP-Flood",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "MITM-ARP-Spoofing",
+      "Precision": 0.9836065573770492,
+      "Recall": 1.0,
+      "F1": 0.9917355371900827,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "Port-Scanning",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "Remote-Code-Execution",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "SQL-Injection",
+      "Precision": 0.979381443298969,
+      "Recall": 0.9895833333333334,
+      "F1": 0.9844559585492227,
+      "Support": 96.0
+    },
+    {
+      "Attack_Class": "SSH-Brute-Force",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "SYN-Flood",
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Support": 60.0
+    },
+    {
+      "Attack_Class": "XSS",
+      "Precision": 0.9852941176470589,
+      "Recall": 0.9710144927536232,
+      "F1": 0.9781021897810219,
+      "Support": 69.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "Feature": "frame_len_max",
+      "Importance": 1676
+    },
+    {
+      "Feature": "unique_dst_port_w_mean",
+      "Importance": 1505
+    },
+    {
+      "Feature": "tcp_window_mean",
+      "Importance": 1230
+    },
+    {
+      "Feature": "frame_len_mean",
+      "Importance": 1016
+    },
+    {
+      "Feature": "tcp_flags_mean",
+      "Importance": 988
+    },
+    {
+      "Feature": "uri_len_mean",
+      "Importance": 948
+    },
+    {
+      "Feature": "dst_port_mean",
+      "Importance": 888
+    },
+    {
+      "Feature": "frame_len_std",
+      "Importance": 831
+    },
+    {
+      "Feature": "http_resp_code_mean",
+      "Importance": 808
+    },
+    {
+      "Feature": "tcp_fin_mean",
+      "Importance": 768
+    },
+    {
+      "Feature": "frame_depth_mean",
+      "Importance": 683
+    },
+    {
+      "Feature": "ip_len_mean",
+      "Importance": 669
+    },
+    {
+      "Feature": "tcp_len_mean",
+      "Importance": 601
+    },
+    {
+      "Feature": "ip_ttl_mean",
+      "Importance": 564
+    },
+    {
+      "Feature": "tcp_syn_mean",
+      "Importance": 542
+    },
+    {
+      "Feature": "unique_dst_port_w_max",
+      "Importance": 505
+    },
+    {
+      "Feature": "ip_flags_mean",
+      "Importance": 485
+    },
+    {
+      "Feature": "unique_src_ip_w_mean",
+      "Importance": 481
+    },
+    {
+      "Feature": "protocol_code_mean",
+      "Importance": 475
+    },
+    {
+      "Feature": "has_http_req_mean",
+      "Importance": 415
+    },
+    {
+      "Feature": "src_port_well_known_mean",
+      "Importance": 362
+    },
+    {
+      "Feature": "udp_len_mean",
+      "Importance": 360
+    },
+    {
+      "Feature": "uri_sql_pattern_mean",
+      "Importance": 307
+    },
+    {
+      "Feature": "http_post_mean",
+      "Importance": 305
+    },
+    {
+      "Feature": "tcp_rst_mean",
+      "Importance": 279
+    },
+    {
+      "Feature": "ip_ttl_std",
+      "Importance": 242
+    },
+    {
+      "Feature": "unique_dst_ip_w_mean",
+      "Importance": 194
+    },
+    {
+      "Feature": "arp_request_mean",
+      "Importance": 187
+    },
+    {
+      "Feature": "delta_time_mean",
+      "Importance": 143
+    },
+    {
+      "Feature": "arp_reply_mean",
+      "Importance": 139
+    },
+    {
+      "Feature": "tcp_ack_mean",
+      "Importance": 100
+    },
+    {
+      "Feature": "uri_special_chars_mean",
+      "Importance": 99
+    },
+    {
+      "Feature": "tcp_syn_sum",
+      "Importance": 39
+    },
+    {
+      "Feature": "delta_mean_w_mean",
+      "Importance": 34
+    },
+    {
+      "Feature": "uri_sql_pattern_sum",
+      "Importance": 27
+    },
+    {
+      "Feature": "unique_src_ip_w_max",
+      "Importance": 17
+    },
+    {
+      "Feature": "tcp_rst_sum",
+      "Importance": 14
+    },
+    {
+      "Feature": "arp_request_sum",
+      "Importance": 14
+    },
+    {
+      "Feature": "arp_reply_sum",
+      "Importance": 13
+    },
+    {
+      "Feature": "delta_time_std",
+      "Importance": 3
+    },
+    {
+      "Feature": "unique_dst_ip_w_max",
+      "Importance": 3
+    },
+    {
+      "Feature": "icmp_type_mean",
+      "Importance": 2
+    },
+    {
+      "Feature": "ip_protocol_mean",
+      "Importance": 0
+    },
+    {
+      "Feature": "eth_type_mean",
+      "Importance": 0
+    },
+    {
+      "Feature": "uri_xss_pattern_mean",
+      "Importance": 0
+    },
+    {
+      "Feature": "uri_xss_pattern_sum",
+      "Importance": 0
+    }
+  ],
+  "prediction_files": {
+    "primary_unified_multiclass": "D:\\SentinelBank_Platform\\outputs\\predictions\\network_final_test_unified_predictions_v1.csv",
+    "binary": "D:\\SentinelBank_Platform\\outputs\\predictions\\network_final_test_binary_predictions_v1.csv"
+  },
+  "created_at_utc": "2026-12-08T05:14:07.940249+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "registry_id": 4,
+  "domain": "FRAUD",
+  "task_name": "PostTx_Full11",
+  "model_name": "LGBM Post-Tx Full (11)",
+  "model_version": "paysim_v1",
+  "alias": "champion",
+  "score_type": "RAW_SCORE_UNCALIBRATED",
+  "frozen_threshold": 0.9751083677966281,
+  "alt_threshold": null,
+  "feature_count": 11,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_post_tx_11_v1.txt",
+  "artifact_sha256": "3f4182a2dab1ff525b39cc10e2022328f6f96e70db9a19fce919706a1f24da85",
+  "matched_eval_splits": [
+    "Validation",
+    "Final Test"
+  ]
+}

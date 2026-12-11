@@ -1,0 +1,99 @@
+{
+  "domain": "PAYSIM",
+  "raw_csv": "D:\\SentinelBank_Platform\\data\\raw\\paysim\\PS_20174392719_1491204439457_log.csv",
+  "raw_sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+  "raw_columns": [
+    "step",
+    "type",
+    "amount",
+    "nameOrig",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "nameDest",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "isFraud",
+    "isFlaggedFraud"
+  ],
+  "excluded_columns": [
+    "nameOrig",
+    "nameDest",
+    "step",
+    "isFlaggedFraud",
+    "isFraud"
+  ],
+  "contracts": {
+    "no_balance_6": {
+      "timing_stage": "Ablation (No Balance Reference)",
+      "uses_post_tx_balances": false,
+      "feature_count": 6,
+      "features": [
+        "log_amount",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Scientific ablation proving amount + transaction type alone are insufficient."
+    },
+    "sender_10": {
+      "timing_stage": "During Transaction \u2014 Inter-Bank (Before Money Leaves)",
+      "uses_post_tx_balances": false,
+      "feature_count": 10,
+      "features": [
+        "log_amount",
+        "log_oldbalanceOrg",
+        "orig_balance_zero",
+        "log_amount_to_orig_balance_ratio",
+        "amount_ge_oldbalance_org",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Leakage-free real-time blocking for transfers to external banks (sender balance only)."
+    },
+    "pre_tx_13": {
+      "timing_stage": "During Transaction \u2014 Intra-Bank (Before Money Leaves)",
+      "uses_post_tx_balances": false,
+      "feature_count": 13,
+      "features": [
+        "log_amount",
+        "log_oldbalanceOrg",
+        "orig_balance_zero",
+        "log_amount_to_orig_balance_ratio",
+        "amount_ge_oldbalance_org",
+        "log_oldbalanceDest",
+        "dest_balance_zero",
+        "log_amount_to_dest_balance_ratio",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Leakage-free real-time blocking for internal same-bank transfers (+3 receiver old-balance signals)."
+    },
+    "post_tx_11": {
+      "timing_stage": "After Transaction \u2014 Post-Settlement Ledger Audit",
+      "uses_post_tx_balances": true,
+      "feature_count": 11,
+      "features": [
+        "log_amount",
+        "orig_balance_emptied",
+        "orig_balance_error_signed_log",
+        "dest_balance_error_signed_log",
+        "orig_balance_mismatch",
+        "dest_balance_mismatch",
+        "type_CASH_IN",
+        "type_CASH_OUT",
+        "type_DEBIT",
+        "type_PAYMENT",
+        "type_TRANSFER"
+      ],
+      "purpose": "Post-settlement ledger reconciliation audit to freeze suspicious receiver accounts."
+    }
+  }
+}

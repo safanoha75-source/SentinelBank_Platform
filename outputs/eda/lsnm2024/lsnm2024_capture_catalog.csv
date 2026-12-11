@@ -1,0 +1,22 @@
+member_index,member_path,file_name,attack_class,is_attack,verified_csv_rows,column_count,has_explicit_label_col,label_provenance,uncompressed_mb
+21,Dataset-Ready (Use This)/Benign/normal_data.csv,normal_data.csv,Normal,0,1259470,61,True,explicit_csv_label,510.36
+10,Dataset-Ready (Use This)/Malicious/DDOS icmp/DDOS ICMP.csv,DDOS ICMP.csv,DDoS-ICMP,1,199991,61,False,folder_derived,73.36
+19,Dataset-Ready (Use This)/Malicious/DDOS RAW/DDOSRAW.csv,DDOSRAW.csv,DDoS-RAW,1,326485,61,False,folder_derived,175.4
+15,Dataset-Ready (Use This)/Malicious/DDOS-UDP/3.csv,3.csv,DDoS-UDP,1,318209,60,False,folder_derived,144.66
+16,Dataset-Ready (Use This)/Malicious/DOS/DOS_csvvvv.csv,DOS_csvvvv.csv,DoS,1,369288,59,False,folder_derived,142.95
+8,Dataset-Ready (Use This)/Malicious/Exploiting FTP/5.csv,5.csv,Exploiting-FTP,1,135729,61,True,explicit_csv_label,50.45
+9,Dataset-Ready (Use This)/Malicious/Exploiting FTP/FTP_EXP1.csv,FTP_EXP1.csv,Exploiting-FTP,1,72074,61,False,folder_derived,36.33
+7,Dataset-Ready (Use This)/Malicious/FTP Brute Force/10.csv,10.csv,FTP-Brute-Force,1,121916,60,False,folder_derived,62.46
+6,Dataset-Ready (Use This)/Malicious/Fuzzing/Fuzzing.csv,Fuzzing.csv,Fuzzing,1,117558,61,True,explicit_csv_label,50.43
+12,Dataset-Ready (Use This)/Malicious/ICMP Flood/ICMP-Flood.csv,ICMP-Flood.csv,ICMP-Flood,1,240082,60,False,folder_derived,110.86
+2,Dataset-Ready (Use This)/Malicious/ARP-spoof/MITM-ARP Spoofing.csv,MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,1,96895,61,True,explicit_csv_label,25.46
+17,Dataset-Ready (Use This)/Malicious/Port Scanning/6.csv,6.csv,Port-Scanning,1,162319,60,False,folder_derived,84.06
+18,Dataset-Ready (Use This)/Malicious/Remote Code Execution/7.csv,7.csv,Remote-Code-Execution,1,278873,60,False,folder_derived,147.92
+1,Dataset-Ready (Use This)/Malicious/SQL injection/SQL Injection.csv,SQL Injection.csv,SQL-Injection,1,271,60,False,folder_derived,0.15
+4,Dataset-Ready (Use This)/Malicious/SQL injection/SQL-Injection2.csv,SQL-Injection2.csv,SQL-Injection,1,17868,60,False,folder_derived,9.96
+14,Dataset-Ready (Use This)/Malicious/SQL injection/SQLinjection-UPDATED.csv,SQLinjection-UPDATED.csv,SQL-Injection,1,269586,60,False,folder_derived,148.93
+13,Dataset-Ready (Use This)/Malicious/SSH Brute Force/12.csv,12.csv,SSH-Brute-Force,1,139762,60,False,folder_derived,69.55
+11,Dataset-Ready (Use This)/Malicious/syn flood/SYN-Flood.csv,SYN-Flood.csv,SYN-Flood,1,199949,61,False,folder_derived,81.27
+5,Dataset-Ready (Use This)/Malicious/XSS/9.csv,9.csv,XSS,1,2128,60,False,folder_derived,1.29
+3,Dataset-Ready (Use This)/Malicious/XSS/XSS-1.csv,XSS-1.csv,XSS,1,2318,60,False,folder_derived,1.25
+20,Dataset-Ready (Use This)/Malicious/XSS/XSS-2.csv,XSS-2.csv,XSS,1,213145,60,False,folder_derived,114.53

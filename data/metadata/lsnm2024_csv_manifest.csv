@@ -1,0 +1,22 @@
+﻿member_path,attack_family_raw,uncompressed_member_bytes,verified_csv_rows,column_count,label_column_present,label_provenance
+Dataset-Ready (Use This)/Malicious/SQL injection/SQL Injection.csv,SQL injection,153646,271,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/ARP-spoof/MITM-ARP Spoofing.csv,ARP-spoof,26697203,96895,61,True,csv_label
+Dataset-Ready (Use This)/Malicious/XSS/XSS-1.csv,XSS,1305675,2318,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/SQL injection/SQL-Injection2.csv,SQL injection,10448428,17868,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/XSS/9.csv,XSS,1355238,2128,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/Fuzzing/Fuzzing.csv,Fuzzing,52881054,117558,61,True,csv_label
+Dataset-Ready (Use This)/Malicious/FTP Brute Force/10.csv,FTP Brute Force,65497025,121916,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/Exploiting FTP/5.csv,Exploiting FTP,52896670,135729,61,True,csv_label
+Dataset-Ready (Use This)/Malicious/Exploiting FTP/FTP_EXP1.csv,Exploiting FTP,38098095,72074,61,False,folder_path
+Dataset-Ready (Use This)/Malicious/DDOS icmp/DDOS ICMP.csv,DDOS icmp,76927206,199991,61,False,folder_path
+Dataset-Ready (Use This)/Malicious/syn flood/SYN-Flood.csv,syn flood,85217668,199949,61,False,folder_path
+Dataset-Ready (Use This)/Malicious/ICMP Flood/ICMP-Flood.csv,ICMP Flood,116241305,240082,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/SSH Brute Force/12.csv,SSH Brute Force,72925935,139762,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/SQL injection/SQLinjection-UPDATED.csv,SQL injection,156166490,269586,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/DDOS-UDP/3.csv,DDOS-UDP,151683286,318209,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/DOS/DOS_csvvvv.csv,DOS,149891251,369288,59,False,folder_path
+Dataset-Ready (Use This)/Malicious/Port Scanning/6.csv,Port Scanning,88146800,162319,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/Remote Code Execution/7.csv,Remote Code Execution,155105952,278873,60,False,folder_path
+Dataset-Ready (Use This)/Malicious/DDOS RAW/DDOSRAW.csv,DDOS RAW,183917982,326485,61,False,folder_path
+Dataset-Ready (Use This)/Malicious/XSS/XSS-2.csv,XSS,120093615,213145,60,False,folder_path
+Dataset-Ready (Use This)/Benign/normal_data.csv,Normal,535153489,1259470,61,True,csv_label

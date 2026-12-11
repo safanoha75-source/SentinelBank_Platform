@@ -1,0 +1,19 @@
+{
+  "registry_id": 3,
+  "domain": "FRAUD",
+  "task_name": "PreTx_IntraBank13",
+  "model_name": "LGBM Pre-Tx (13)",
+  "model_version": "paysim_v1",
+  "alias": "companion",
+  "score_type": "RAW_SCORE_UNCALIBRATED",
+  "frozen_threshold": 0.7938896091710785,
+  "alt_threshold": null,
+  "feature_count": 13,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_pre_tx_13_v1.txt",
+  "artifact_sha256": "f092126fc207a6c49f5c81fbd42532f34dff8617ba18cc39a9e24f958159186b",
+  "matched_eval_splits": [
+    "Validation",
+    "Final Test"
+  ]
+}

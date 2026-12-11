@@ -1,0 +1,19 @@
+{
+  "registry_id": 5,
+  "domain": "FRAUD",
+  "task_name": "PostTx_SGD11",
+  "model_name": "Incremental SGD (11)",
+  "model_version": "paysim_v1",
+  "alias": "companion",
+  "score_type": "RAW_DECISION_MARGIN",
+  "frozen_threshold": 32.104469299316406,
+  "alt_threshold": null,
+  "feature_count": 11,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_sgd_post_tx_11_v1.joblib",
+  "artifact_sha256": "8124466fc989cd40a84092fe38e40177dd0b190349dbdece64510e17a7dd6800",
+  "matched_eval_splits": [
+    "Validation",
+    "Final Test"
+  ]
+}

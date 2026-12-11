@@ -1,0 +1,292 @@
+{
+  "domain": "SQLI",
+  "task": "Binary",
+  "model_name": "LightGBM",
+  "model_version": "sqli_v1",
+  "model_artifact": "D:\\SentinelBank_Platform\\models\\sqli\\sqli_best_pipeline_v1.joblib",
+  "raw_sha256": "47c62d0e4feddaa56132ce459cf5bbc8d170427212b01208ab784fce0d21ed03",
+  "feature_names": [
+    "no_letter",
+    "no_digit",
+    "no_special_char",
+    "no_keyword",
+    "query_length",
+    "query_entropy",
+    "no_semicolon",
+    "no_single_quote",
+    "no_double_quote",
+    "no_percentage",
+    "no_whitespace",
+    "no_punctuation",
+    "no_logical_operator",
+    "no_operator",
+    "no_or",
+    "no_and",
+    "no_comment",
+    "no_null_value"
+  ],
+  "frozen_threshold_max_f1": 0.23576783398264453,
+  "frozen_threshold_low_fpr": 0.582954582898934,
+  "score_type": "Probability",
+  "reload_parity": "PASSED",
+  "zero_group_overlap_verified": true,
+  "final_test_used_once": true,
+  "official_final_test_metrics": {
+    "Threshold": 0.23576783398264453,
+    "Accuracy": 0.9955756873485726,
+    "Balanced_Acc": 0.9956158300191249,
+    "Precision": 0.9942409583045381,
+    "Recall": 0.9960766212785599,
+    "Specificity": 0.9951550387596899,
+    "FPR": 0.0048449612403100775,
+    "F1": 0.9951579432787642,
+    "PR_AUC": 0.9996897558076256,
+    "ROC_AUC": 0.9996944979667487,
+    "TN": 5135,
+    "FP": 25,
+    "FN": 17,
+    "TP": 4316,
+    "Inference_ms_per_row": 0.00753,
+    "Rows_per_sec": 132740.3
+  },
+  "official_final_test_low_fpr_metrics": {
+    "Threshold": 0.582954582898934,
+    "Accuracy": 0.9964184135678922,
+    "Balanced_Acc": 0.9962615639485686,
+    "Precision": 0.9976846492243575,
+    "Recall": 0.9944611123932611,
+    "Specificity": 0.998062015503876,
+    "FPR": 0.001937984496124031,
+    "F1": 0.9960702727693019,
+    "PR_AUC": 0.9996897558076256,
+    "ROC_AUC": 0.9996944979667487,
+    "TN": 5150,
+    "FP": 10,
+    "FN": 24,
+    "TP": 4309
+  },
+  "sensitivity_conflict_free_metrics": {
+    "Threshold": 0.23576783398264453,
+    "Accuracy": 0.9965961067971493,
+    "Balanced_Acc": 0.9966943850805983,
+    "Precision": 0.9946967950195988,
+    "Recall": 0.9979181124219292,
+    "Specificity": 0.9954706577392675,
+    "FPR": 0.004529342260732572,
+    "F1": 0.9963048498845266,
+    "PR_AUC": 0.9999064939313065,
+    "ROC_AUC": 0.9999175481047589,
+    "TN": 5055,
+    "FP": 23,
+    "FN": 9,
+    "TP": 4314
+  },
+  "sensitivity_deduplicated_metrics": {
+    "Threshold": 0.23576783398264453,
+    "Accuracy": 0.9959128065395095,
+    "Balanced_Acc": 0.9954898000488484,
+    "Precision": 0.9954326313118498,
+    "Recall": 0.9977110885045778,
+    "Specificity": 0.9932685115931189,
+    "FPR": 0.006731488406881077,
+    "F1": 0.9965705576019307,
+    "PR_AUC": 0.9999408382855621,
+    "ROC_AUC": 0.9999119283618066,
+    "TN": 2656,
+    "FP": 18,
+    "FN": 9,
+    "TP": 3923
+  },
+  "validation_leaderboard": [
+    {
+      "Model": "LightGBM",
+      "Fit_Sec": 0.548,
+      "Val_Infer_ms_per_row": 0.00484,
+      "Threshold": 0.23576783398264453,
+      "Accuracy": 0.994732683697656,
+      "Balanced_Acc": 0.9947386181152905,
+      "Precision": 0.9936599423631124,
+      "Recall": 0.9948066935949221,
+      "Specificity": 0.9946705426356589,
+      "FPR": 0.005329457364341085,
+      "F1": 0.994232987312572,
+      "PR_AUC": 0.9996044258574879,
+      "ROC_AUC": 0.9996387246876635,
+      "TN": 4106,
+      "FP": 22,
+      "FN": 18,
+      "TP": 3448
+    },
+    {
+      "Model": "ExtraTrees",
+      "Fit_Sec": 0.883,
+      "Val_Infer_ms_per_row": 0.01476,
+      "Threshold": 0.47949213506496624,
+      "Accuracy": 0.9944693178825389,
+      "Balanced_Acc": 0.9944038321322973,
+      "Precision": 0.9942263279445728,
+      "Recall": 0.9936526255049047,
+      "Specificity": 0.9951550387596899,
+      "FPR": 0.0048449612403100775,
+      "F1": 0.9939393939393939,
+      "PR_AUC": 0.9995702841299405,
+      "ROC_AUC": 0.999604966518606,
+      "TN": 4108,
+      "FP": 20,
+      "FN": 22,
+      "TP": 3444
+    },
+    {
+      "Model": "RandomForest",
+      "Fit_Sec": 1.869,
+      "Val_Infer_ms_per_row": 0.01197,
+      "Threshold": 0.5401740419488724,
+      "Accuracy": 0.9938109033447459,
+      "Balanced_Acc": 0.9937982119772586,
+      "Precision": 0.9927933121937158,
+      "Recall": 0.9936526255049047,
+      "Specificity": 0.9939437984496124,
+      "FPR": 0.006056201550387597,
+      "F1": 0.9932227829848594,
+      "PR_AUC": 0.9995101352718908,
+      "ROC_AUC": 0.9995527566795046,
+      "TN": 4103,
+      "FP": 25,
+      "FN": 22,
+      "TP": 3444
+    },
+    {
+      "Model": "DecisionTree",
+      "Fit_Sec": 0.193,
+      "Val_Infer_ms_per_row": 0.00061,
+      "Threshold": 0.3226474640194632,
+      "Accuracy": 0.9920990255464841,
+      "Balanced_Acc": 0.9922698685346467,
+      "Precision": 0.9885255306942053,
+      "Recall": 0.9942296595499135,
+      "Specificity": 0.9903100775193798,
+      "FPR": 0.009689922480620155,
+      "F1": 0.9913693901035673,
+      "PR_AUC": 0.9965101960973373,
+      "ROC_AUC": 0.9970302246742441,
+      "TN": 4088,
+      "FP": 40,
+      "FN": 20,
+      "TP": 3446
+    },
+    {
+      "Model": "LogisticRegression",
+      "Fit_Sec": 0.28,
+      "Val_Infer_ms_per_row": 0.00081,
+      "Threshold": 0.4129337165553193,
+      "Accuracy": 0.9728733210429287,
+      "Balanced_Acc": 0.9731745567126058,
+      "Precision": 0.9643874643874644,
+      "Recall": 0.9766301211771494,
+      "Specificity": 0.969718992248062,
+      "FPR": 0.030281007751937983,
+      "F1": 0.9704701834862385,
+      "PR_AUC": 0.9947325489196215,
+      "ROC_AUC": 0.9945983434873433,
+      "TN": 4003,
+      "FP": 125,
+      "FN": 81,
+      "TP": 3385
+    },
+    {
+      "Model": "DummyPrior",
+      "Fit_Sec": 0.057,
+      "Val_Infer_ms_per_row": 0.00076,
+      "Threshold": 0.5,
+      "Accuracy": 0.5435870424018963,
+      "Balanced_Acc": 0.5,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "Specificity": 1.0,
+      "FPR": 0.0,
+      "F1": 0.0,
+      "PR_AUC": 0.45641295759810374,
+      "ROC_AUC": 0.5,
+      "TN": 4128,
+      "FP": 0,
+      "FN": 3466,
+      "TP": 0
+    }
+  ],
+  "feature_importance": [
+    {
+      "Feature": "query_entropy",
+      "Importance": 1485
+    },
+    {
+      "Feature": "no_letter",
+      "Importance": 984
+    },
+    {
+      "Feature": "no_digit",
+      "Importance": 864
+    },
+    {
+      "Feature": "query_length",
+      "Importance": 778
+    },
+    {
+      "Feature": "no_whitespace",
+      "Importance": 771
+    },
+    {
+      "Feature": "no_punctuation",
+      "Importance": 713
+    },
+    {
+      "Feature": "no_keyword",
+      "Importance": 669
+    },
+    {
+      "Feature": "no_special_char",
+      "Importance": 629
+    },
+    {
+      "Feature": "no_operator",
+      "Importance": 510
+    },
+    {
+      "Feature": "no_single_quote",
+      "Importance": 310
+    },
+    {
+      "Feature": "no_double_quote",
+      "Importance": 239
+    },
+    {
+      "Feature": "no_semicolon",
+      "Importance": 237
+    },
+    {
+      "Feature": "no_comment",
+      "Importance": 234
+    },
+    {
+      "Feature": "no_and",
+      "Importance": 163
+    },
+    {
+      "Feature": "no_logical_operator",
+      "Importance": 138
+    },
+    {
+      "Feature": "no_or",
+      "Importance": 122
+    },
+    {
+      "Feature": "no_percentage",
+      "Importance": 93
+    },
+    {
+      "Feature": "no_null_value",
+      "Importance": 48
+    }
+  ],
+  "unified_predictions_csv": "D:\\SentinelBank_Platform\\outputs\\predictions\\sqli_final_test_unified_predictions_v1.csv",
+  "created_at_utc": "2026-12-07T11:02:16.261679+00:00"
+}

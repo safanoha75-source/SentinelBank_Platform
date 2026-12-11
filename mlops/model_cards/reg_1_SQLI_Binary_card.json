@@ -1,0 +1,20 @@
+{
+  "registry_id": 1,
+  "domain": "SQLI",
+  "task_name": "Binary",
+  "model_name": "LightGBM",
+  "model_version": "sqli_v1",
+  "alias": "champion",
+  "score_type": "Probability",
+  "frozen_threshold": 0.23576783398264453,
+  "alt_threshold": 0.582954582898934,
+  "feature_count": 18,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\sqli\\sqli_best_pipeline_v1.joblib",
+  "artifact_sha256": "836fb7c03978922c73c80f93123328d3f8f0fbf2eb8c8acd9574fa94bdf9fa6c",
+  "matched_eval_splits": [
+    "Final Test (Max-F1)",
+    "Final Test (Low-FPR)",
+    "Validation"
+  ]
+}

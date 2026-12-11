@@ -1,0 +1,27 @@
+﻿project:
+  name: "SentinelBank — Platform Cyber Attack"
+  root: "D:\\SentinelBank_Platform"
+  database: "SentinelBankDB"
+  dashboard_title: "SENTINELBANK — PLATFORM CYBER ATTACK"
+  random_state: 42
+
+domains:
+  sqli:
+    raw_file: "data/raw/sqli/SQLI_Dataset.csv"
+    split_strategy: "group_aware_signature"
+    feature_count: 18
+  paysim:
+    raw_file: "data/raw/paysim/PS_20174392719_1491204439457_log.csv"
+    train_max_step: 520
+    val_min_step: 521
+    val_max_step: 631
+    test_min_step: 632
+    feature_contracts:
+      ablation: 6
+      sender_only: 10
+      pre_transaction: 13
+      post_transaction: 11
+  lsnm2024:
+    raw_archive: "data/raw/lsnm2024/LSNM2024 Dataset.zip"
+    split_strategy: "stratified_group_kfold_capture_local"
+    validation_fpr_target: 0.004

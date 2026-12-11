@@ -1,0 +1,531 @@
+{
+  "domain": "FRAUD",
+  "dataset": "PaySim",
+  "model_version": "paysim_v1",
+  "raw_sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+  "split_boundaries": {
+    "train_max_step": 520,
+    "val_min_step": 521,
+    "val_max_step": 631,
+    "test_min_step": 632
+  },
+  "final_test_rows": 89466,
+  "final_test_fraud": 1252,
+  "final_test_used_once": true,
+  "thresholds_frozen_from_validation": true,
+  "validation_leaderboard": [
+    {
+      "Model": "LGBM Sender-Only (10)",
+      "Contract": "sender_10",
+      "Stage": "Pre-Tx: Inter-Bank (Sender-Only)",
+      "Num_Features": 10,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 1.7078754487144487,
+      "Accuracy": 0.9983363589279455,
+      "Balanced_Acc": 0.9187335280266786,
+      "Precision": 0.8862007168458781,
+      "Recall": 0.838135593220339,
+      "Specificity": 0.9993314628330183,
+      "FPR": 0.0006685371669816337,
+      "F1": 0.8614982578397212,
+      "PR_AUC": 0.9373733244406514,
+      "ROC_AUC": 0.9971610568758016,
+      "Alert_Volume": 1116,
+      "TN": 189840,
+      "FP": 127,
+      "FN": 191,
+      "TP": 989,
+      "Infer_ms_per_row": 0.009237,
+      "Rows_per_sec": 108255.4,
+      "Train_Sec": 108.93,
+      "Best_Iter": 399,
+      "Scale_Pos_Weight": 32.42,
+      "Reload_Parity": "PASSED",
+      "Artifact_Path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_sender_10_v1.txt"
+    },
+    {
+      "Model": "LGBM Pre-Tx (13)",
+      "Contract": "pre_tx_13",
+      "Stage": "Pre-Tx: Intra-Bank (Leakage-Free)",
+      "Num_Features": 13,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 0.7938896091710785,
+      "Accuracy": 0.9985508535315751,
+      "Balanced_Acc": 0.957161248256053,
+      "Precision": 0.8591885441527446,
+      "Recall": 0.9152542372881356,
+      "Specificity": 0.9990682592239705,
+      "FPR": 0.0009317407760295209,
+      "F1": 0.8863356585966352,
+      "PR_AUC": 0.9617883989179214,
+      "ROC_AUC": 0.9997633844165441,
+      "Alert_Volume": 1257,
+      "TN": 189790,
+      "FP": 177,
+      "FN": 100,
+      "TP": 1080,
+      "Infer_ms_per_row": 0.003889,
+      "Rows_per_sec": 257140.6,
+      "Train_Sec": 89.44,
+      "Best_Iter": 400,
+      "Scale_Pos_Weight": 32.42,
+      "Reload_Parity": "PASSED",
+      "Artifact_Path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_pre_tx_13_v1.txt"
+    },
+    {
+      "Model": "LGBM Post-Tx Full (11)",
+      "Contract": "post_tx_11",
+      "Stage": "Post-Tx: Ledger Audit (Full)",
+      "Num_Features": 11,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 0.9751083677966281,
+      "Accuracy": 0.9999947684243017,
+      "Balanced_Acc": 0.9995762711864407,
+      "Precision": 1.0,
+      "Recall": 0.9991525423728813,
+      "Specificity": 1.0,
+      "FPR": 0.0,
+      "F1": 0.9995760915642221,
+      "PR_AUC": 0.9992695288024555,
+      "ROC_AUC": 0.9999671330069548,
+      "Alert_Volume": 1179,
+      "TN": 189967,
+      "FP": 0,
+      "FN": 1,
+      "TP": 1179,
+      "Infer_ms_per_row": 0.000349,
+      "Rows_per_sec": 2864792.8,
+      "Train_Sec": 16.12,
+      "Best_Iter": 33,
+      "Scale_Pos_Weight": 32.42,
+      "Reload_Parity": "PASSED",
+      "Artifact_Path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_post_tx_11_v1.txt"
+    },
+    {
+      "Model": "Incremental SGD (11)",
+      "Contract": "post_tx_11",
+      "Stage": "Post-Tx: Ledger Audit (Full)",
+      "Num_Features": 11,
+      "Score_Type": "RAW_DECISION_MARGIN",
+      "Threshold": 32.104469299316406,
+      "Accuracy": 0.995458992293889,
+      "Balanced_Acc": 0.9884512635691498,
+      "Precision": 0.5778443113772455,
+      "Recall": 0.9813559322033898,
+      "Specificity": 0.9955465949349097,
+      "FPR": 0.004453405065090252,
+      "F1": 0.7273869346733668,
+      "PR_AUC": 0.7570504164628956,
+      "ROC_AUC": 0.9975306995782407,
+      "Alert_Volume": 2004,
+      "TN": 189121,
+      "FP": 846,
+      "FN": 22,
+      "TP": 1158,
+      "Infer_ms_per_row": 9.3e-05,
+      "Rows_per_sec": 10768177.7,
+      "Train_Sec": 15.58,
+      "Best_Iter": 1,
+      "Scale_Pos_Weight": 1051.07,
+      "Reload_Parity": "PASSED",
+      "Artifact_Path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_sgd_post_tx_11_v1.joblib"
+    },
+    {
+      "Model": "LGBM No-Balance (6)",
+      "Contract": "no_balance_6",
+      "Stage": "Ablation (No Balance)",
+      "Num_Features": 6,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 1.8537980447405138,
+      "Accuracy": 0.9947631927260171,
+      "Balanced_Acc": 0.5998499739428427,
+      "Precision": 0.8054607508532423,
+      "Recall": 0.2,
+      "Specificity": 0.9996999478856854,
+      "FPR": 0.00030005211431459146,
+      "F1": 0.32043448744059744,
+      "PR_AUC": 0.24826223957633592,
+      "ROC_AUC": 0.8906543848427555,
+      "Alert_Volume": 293,
+      "TN": 189910,
+      "FP": 57,
+      "FN": 944,
+      "TP": 236,
+      "Infer_ms_per_row": 0.000544,
+      "Rows_per_sec": 1839807.7,
+      "Train_Sec": 18.88,
+      "Best_Iter": 54,
+      "Scale_Pos_Weight": 32.42,
+      "Reload_Parity": "PASSED",
+      "Artifact_Path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_no_balance_6_v1.txt"
+    }
+  ],
+  "validation_pretx_ensemble": [
+    {
+      "Ensemble_Rule": "Sender 10 AND Pre 13 (High Precision)",
+      "Precision": 0.94615,
+      "Recall": 0.8339,
+      "F1": 0.88649,
+      "FP": 56,
+      "FN": 196,
+      "TP": 984
+    },
+    {
+      "Ensemble_Rule": "Sender 10 OR  Pre 13 (Max Coverage)",
+      "Precision": 0.81395,
+      "Recall": 0.91949,
+      "F1": 0.86351,
+      "FP": 248,
+      "FN": 95,
+      "TP": 1085
+    }
+  ],
+  "final_test_leaderboard": [
+    {
+      "Model": "LGBM Sender-Only (10)",
+      "Contract": "sender_10",
+      "Stage": "Pre-Tx: Inter-Bank (Sender-Only)",
+      "Num_Features": 10,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 1.7078754487144487,
+      "Accuracy": 0.996803254867771,
+      "Balanced_Acc": 0.914522335714101,
+      "Precision": 0.9343525179856115,
+      "Recall": 0.8298722044728435,
+      "Specificity": 0.9991724669553586,
+      "FPR": 0.0008275330446414402,
+      "F1": 0.8790186125211505,
+      "PR_AUC": 0.9646846598020304,
+      "ROC_AUC": 0.9986547427034648,
+      "Alert_Volume": 1112,
+      "TN": 88141,
+      "FP": 73,
+      "FN": 213,
+      "TP": 1039,
+      "Infer_ms_per_row": 0.005755,
+      "Rows_per_sec": 173761.2
+    },
+    {
+      "Model": "LGBM Pre-Tx (13)",
+      "Contract": "pre_tx_13",
+      "Stage": "Pre-Tx: Intra-Bank (Leakage-Free)",
+      "Num_Features": 13,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 0.7938896091710785,
+      "Accuracy": 0.9974962555607717,
+      "Balanced_Acc": 0.9530619736740982,
+      "Precision": 0.9131832797427653,
+      "Recall": 0.9073482428115016,
+      "Specificity": 0.9987757045366948,
+      "FPR": 0.0012242954633051443,
+      "F1": 0.9102564102564102,
+      "PR_AUC": 0.9759188439884812,
+      "ROC_AUC": 0.9996839074756558,
+      "Alert_Volume": 1244,
+      "TN": 88106,
+      "FP": 108,
+      "FN": 116,
+      "TP": 1136,
+      "Infer_ms_per_row": 0.004462,
+      "Rows_per_sec": 224118.7
+    },
+    {
+      "Model": "LGBM Post-Tx Full (11)",
+      "Contract": "post_tx_11",
+      "Stage": "Post-Tx: Ledger Audit (Full)",
+      "Num_Features": 11,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 0.9751083677966281,
+      "Accuracy": 0.9999888225694678,
+      "Balanced_Acc": 0.9996006389776357,
+      "Precision": 1.0,
+      "Recall": 0.9992012779552716,
+      "Specificity": 1.0,
+      "FPR": 0.0,
+      "F1": 0.9996004794246903,
+      "PR_AUC": 0.9999728828935434,
+      "ROC_AUC": 0.9999996016077951,
+      "Alert_Volume": 1251,
+      "TN": 88214,
+      "FP": 0,
+      "FN": 1,
+      "TP": 1251,
+      "Infer_ms_per_row": 0.00072,
+      "Rows_per_sec": 1388219.1
+    },
+    {
+      "Model": "Incremental SGD (11)",
+      "Contract": "post_tx_11",
+      "Stage": "Post-Tx: Ledger Audit (Full)",
+      "Num_Features": 11,
+      "Score_Type": "RAW_DECISION_MARGIN",
+      "Threshold": 32.104469299316406,
+      "Accuracy": 0.9952495920237856,
+      "Balanced_Acc": 0.9853866026930878,
+      "Precision": 0.7560371517027864,
+      "Recall": 0.9752396166134185,
+      "Specificity": 0.9955335887727571,
+      "FPR": 0.004466411227242841,
+      "F1": 0.8517614230903383,
+      "PR_AUC": 0.846136856974432,
+      "ROC_AUC": 0.9969448659957114,
+      "Alert_Volume": 1615,
+      "TN": 87820,
+      "FP": 394,
+      "FN": 31,
+      "TP": 1221,
+      "Infer_ms_per_row": 0.000119,
+      "Rows_per_sec": 8387568.5
+    },
+    {
+      "Model": "LGBM No-Balance (6)",
+      "Contract": "no_balance_6",
+      "Stage": "Ablation (No Balance)",
+      "Num_Features": 6,
+      "Score_Type": "RAW_SCORE_UNCALIBRATED",
+      "Threshold": 1.8537980447405138,
+      "Accuracy": 0.9884648916906982,
+      "Balanced_Acc": 0.600063907542296,
+      "Precision": 0.8900709219858156,
+      "Recall": 0.20047923322683706,
+      "Specificity": 0.999648581857755,
+      "FPR": 0.0003514181422449951,
+      "F1": 0.3272490221642764,
+      "PR_AUC": 0.31489767662223705,
+      "ROC_AUC": 0.8923907704550313,
+      "Alert_Volume": 282,
+      "TN": 88183,
+      "FP": 31,
+      "FN": 1001,
+      "TP": 251,
+      "Infer_ms_per_row": 0.000978,
+      "Rows_per_sec": 1022435.9
+    }
+  ],
+  "final_test_pretx_and_ensemble": {
+    "Ensemble_Rule": "Sender 10 AND Pre 13 (Frozen Thresholds)",
+    "Precision": 0.9627213420316869,
+    "Recall": 0.8250798722044729,
+    "F1": 0.8886021505376344,
+    "TN": 88174,
+    "FP": 40,
+    "FN": 219,
+    "TP": 1033
+  },
+  "feature_importance": {
+    "LGBM Sender-Only (10)": [
+      {
+        "Feature": "amount_ge_oldbalance_org",
+        "Gain": 2553726196.338625,
+        "Split": 469
+      },
+      {
+        "Feature": "log_oldbalanceOrg",
+        "Gain": 863339686.5699587,
+        "Split": 3303
+      },
+      {
+        "Feature": "log_amount",
+        "Gain": 360416426.999012,
+        "Split": 4371
+      },
+      {
+        "Feature": "log_amount_to_orig_balance_ratio",
+        "Gain": 339142343.5930629,
+        "Split": 1885
+      },
+      {
+        "Feature": "type_PAYMENT",
+        "Gain": 58139977.192278385,
+        "Split": 111
+      },
+      {
+        "Feature": "type_CASH_IN",
+        "Gain": 57560171.42355347,
+        "Split": 199
+      },
+      {
+        "Feature": "type_CASH_OUT",
+        "Gain": 41864714.106808186,
+        "Split": 803
+      },
+      {
+        "Feature": "type_TRANSFER",
+        "Gain": 33283707.429979324,
+        "Split": 514
+      },
+      {
+        "Feature": "orig_balance_zero",
+        "Gain": 7305245.863582611,
+        "Split": 35
+      },
+      {
+        "Feature": "type_DEBIT",
+        "Gain": 937352.1654624939,
+        "Split": 280
+      }
+    ],
+    "LGBM Pre-Tx (13)": [
+      {
+        "Feature": "amount_ge_oldbalance_org",
+        "Gain": 1076393470.8483782,
+        "Split": 219
+      },
+      {
+        "Feature": "log_oldbalanceDest",
+        "Gain": 863886017.9688835,
+        "Split": 1700
+      },
+      {
+        "Feature": "log_amount_to_orig_balance_ratio",
+        "Gain": 301183222.2890396,
+        "Split": 1272
+      },
+      {
+        "Feature": "log_amount_to_dest_balance_ratio",
+        "Gain": 137659990.83866787,
+        "Split": 1753
+      },
+      {
+        "Feature": "log_amount",
+        "Gain": 21581743.13583088,
+        "Split": 3275
+      },
+      {
+        "Feature": "type_PAYMENT",
+        "Gain": 18493089.75025177,
+        "Split": 13
+      },
+      {
+        "Feature": "log_oldbalanceOrg",
+        "Gain": 8327084.02128315,
+        "Split": 3096
+      },
+      {
+        "Feature": "type_TRANSFER",
+        "Gain": 7874138.2590065,
+        "Split": 224
+      },
+      {
+        "Feature": "type_CASH_OUT",
+        "Gain": 4285314.097112656,
+        "Split": 293
+      },
+      {
+        "Feature": "type_CASH_IN",
+        "Gain": 533345.9221019745,
+        "Split": 55
+      },
+      {
+        "Feature": "type_DEBIT",
+        "Gain": 14463.32317352295,
+        "Split": 21
+      },
+      {
+        "Feature": "orig_balance_zero",
+        "Gain": 12757.316312789917,
+        "Split": 49
+      },
+      {
+        "Feature": "dest_balance_zero",
+        "Gain": 5440.473501205444,
+        "Split": 30
+      }
+    ],
+    "LGBM Post-Tx Full (11)": [
+      {
+        "Feature": "orig_balance_emptied",
+        "Gain": 128476858.1312828,
+        "Split": 46
+      },
+      {
+        "Feature": "orig_balance_error_signed_log",
+        "Gain": 17692615.94700432,
+        "Split": 279
+      },
+      {
+        "Feature": "dest_balance_error_signed_log",
+        "Gain": 779841.5645856857,
+        "Split": 320
+      },
+      {
+        "Feature": "type_TRANSFER",
+        "Gain": 204581.57401275635,
+        "Split": 25
+      },
+      {
+        "Feature": "log_amount",
+        "Gain": 43743.215772628784,
+        "Split": 257
+      },
+      {
+        "Feature": "type_CASH_IN",
+        "Gain": 26286.47957611084,
+        "Split": 4
+      },
+      {
+        "Feature": "type_CASH_OUT",
+        "Gain": 3566.5106105804443,
+        "Split": 30
+      },
+      {
+        "Feature": "dest_balance_mismatch",
+        "Gain": 1869.2954921722412,
+        "Split": 27
+      },
+      {
+        "Feature": "orig_balance_mismatch",
+        "Gain": 191.9117088317871,
+        "Split": 2
+      },
+      {
+        "Feature": "type_DEBIT",
+        "Gain": 0.0,
+        "Split": 0
+      },
+      {
+        "Feature": "type_PAYMENT",
+        "Gain": 0.0,
+        "Split": 0
+      }
+    ],
+    "LGBM No-Balance (6)": [
+      {
+        "Feature": "log_amount",
+        "Gain": 71961823.97603369,
+        "Split": 1021
+      },
+      {
+        "Feature": "type_CASH_OUT",
+        "Gain": 15751056.111366272,
+        "Split": 60
+      },
+      {
+        "Feature": "type_TRANSFER",
+        "Gain": 6759711.453442574,
+        "Split": 62
+      },
+      {
+        "Feature": "type_PAYMENT",
+        "Gain": 1016071.2973861694,
+        "Split": 33
+      },
+      {
+        "Feature": "type_CASH_IN",
+        "Gain": 925376.0445957184,
+        "Split": 51
+      },
+      {
+        "Feature": "type_DEBIT",
+        "Gain": 479692.74517059326,
+        "Split": 38
+      }
+    ]
+  },
+  "prediction_files": {
+    "primary_unified_posttx_11": "D:\\SentinelBank_Platform\\outputs\\predictions\\paysim_final_test_unified_predictions_v1.csv",
+    "pretx_sender_10": "D:\\SentinelBank_Platform\\outputs\\predictions\\paysim_final_test_pretx_sender10_predictions_v1.csv",
+    "pretx_intrabank_13": "D:\\SentinelBank_Platform\\outputs\\predictions\\paysim_final_test_pretx_13_predictions_v1.csv"
+  },
+  "created_at_utc": "2026-12-07T11:22:20.607782+00:00"
+}

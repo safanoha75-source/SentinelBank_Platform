@@ -1,0 +1,4 @@
+Split,Rows,Row_Share_Pct,Normal_Rows,Fraud_Rows,Fraud_Rate_Pct
+Train (1-520),6082007,95.59,6076226,5781,0.0951
+Validation (521-631),191147,3.0,189967,1180,0.6173
+Final Test (632-743),89466,1.41,88214,1252,1.3994

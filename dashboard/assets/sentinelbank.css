@@ -1,0 +1,641 @@
+/* SentinelBank - Platform Cyber Attack | Obsidian Cyber-SOC Control Center (v3) */
+:root {
+  --bg-obsidian: #060911;
+  --bg-panel: #0c1220;
+  --bg-panel-alt: #10182b;
+  --border-panel: #1b2740;
+  --danger-crimson: #ff2e55;
+  --danger-rose: #e11d48;
+  --warn-amber: #f59e0b;
+  --safe-emerald: #10b981;
+  --cyber-cyan: #00e5ff;
+  --cyber-blue: #3b82f6;
+  --cyber-violet: #8b5cf6;
+  --text-bright: #f8fafc;
+  --text-main: #dbe4f0;
+  --text-muted: #8b9bb4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--bg-obsidian) !important;
+  color: var(--text-main) !important;
+  font-family: "Segoe UI", "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Sticky Top Command Navigation */
+.sb-top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #070b14 0%, #0e1629 50%, #070b14 100%);
+  border-bottom: 1px solid #1e2d4a;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65);
+  padding: 10px 22px;
+}
+
+.sb-top-nav-inner {
+  max-width: 1760px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sb-brand-block { display: flex; flex-direction: column; min-width: 215px; }
+
+.sb-brand-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  background: linear-gradient(90deg, #00e5ff 0%, #ff2e55 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.sb-brand-sub {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sb-nav-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.sb-nav-btn {
+  padding: 8px 14px !important;
+  border-radius: 9px !important;
+  border: 1px solid #1c2840 !important;
+  background: rgba(13, 19, 32, 0.85) !important;
+  color: #b8c7dc !important;
+  font-weight: 600 !important;
+  font-size: 0.83rem !important;
+  white-space: nowrap;
+  transition: all 0.16s ease !important;
+}
+
+.sb-nav-btn:hover {
+  background: rgba(255, 46, 85, 0.12) !important;
+  border-color: rgba(255, 46, 85, 0.55) !important;
+  color: #ffffff !important;
+}
+
+.sb-nav-btn-active {
+  background: linear-gradient(135deg, rgba(255, 46, 85, 0.24), rgba(0, 229, 255, 0.16)) !important;
+  border-color: var(--danger-crimson) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 16px rgba(255, 46, 85, 0.25);
+}
+
+.sb-nav-agent {
+  border-color: rgba(255, 46, 85, 0.45) !important;
+  color: #fda4af !important;
+}
+
+.sb-health-cluster {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sb-main-full {
+  max-width: 1760px;
+  margin: 0 auto;
+  padding: 16px 22px 48px 22px;
+  min-height: calc(100vh - 70px);
+}
+
+/* Context Header Bar */
+.sb-context-bar {
+  background: linear-gradient(90deg, #0c1220 0%, #14182b 60%, #190e1b 100%);
+  border: 1px solid var(--border-panel);
+  border-left: 4px solid var(--danger-crimson);
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Strictly Contained Obsidian SOC Cards (Zero Overflow / Overlap) */
+.sb-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  background: linear-gradient(155deg, #0c1220 0%, #0f1729 100%);
+  border: 1px solid var(--border-panel);
+  border-radius: 13px;
+  padding: 15px 17px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.42);
+}
+
+.sb-card-danger {
+  border-color: rgba(255, 46, 85, 0.35);
+  box-shadow: 0 8px 26px rgba(255, 46, 85, 0.08);
+}
+
+.sb-card .dash-graph,
+.sb-card .js-plotly-plot,
+.sb-card .plot-container {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* KPI Tile with Sparkline Support */
+.sb-kpi-card {
+  background: linear-gradient(155deg, #0d1424 0%, #111b30 100%);
+  border: 1px solid var(--border-panel);
+  border-top: 3px solid var(--cyber-cyan);
+  border-radius: 12px;
+  padding: 13px 15px;
+  height: 100%;
+  overflow: hidden;
+}
+
+.sb-kpi-emerald { border-top-color: var(--safe-emerald); }
+.sb-kpi-crimson { border-top-color: var(--danger-crimson); }
+.sb-kpi-amber   { border-top-color: var(--warn-amber); }
+.sb-kpi-violet  { border-top-color: var(--cyber-violet); }
+.sb-kpi-rose    { border-top-color: var(--danger-rose); }
+
+.sb-kpi-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.sb-kpi-value {
+  font-size: 1.58rem;
+  font-weight: 800;
+  color: var(--text-bright);
+  line-height: 1.12;
+}
+
+.sb-kpi-value-danger  { color: #ff4d6d; }
+.sb-kpi-value-emerald { color: #34d399; }
+.sb-kpi-value-amber   { color: #fbbf24; }
+.sb-kpi-value-cyan    { color: #22d3ee; }
+
+.sb-kpi-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.sb-section-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  letter-spacing: 0.02em;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Pills & Severity Badges (NIDS / IDS Style) */
+.sb-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.sb-pill-ok     { background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.5); }
+.sb-pill-danger { background: rgba(255, 46, 85, 0.18);  color: #ff6b81; border: 1px solid rgba(255, 46, 85, 0.55); }
+.sb-pill-warn   { background: rgba(245, 158, 11, 0.18); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.5); }
+.sb-pill-info   { background: rgba(0, 229, 255, 0.14);  color: #22d3ee; border: 1px solid rgba(0, 229, 255, 0.45); }
+.sb-pill-violet { background: rgba(139, 92, 246, 0.18); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.5); }
+
+/* Horizontal Segmented Status Bars (Control Center & IDS Attack Breakdown Style) */
+.sb-bar-row {
+  margin-bottom: 11px;
+}
+.sb-bar-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.79rem;
+  color: #cbd5e1;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.sb-bar-track {
+  height: 9px;
+  width: 100%;
+  background: #141d31;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #1e2d4a;
+}
+.sb-bar-fill-cyan    { height: 100%; background: linear-gradient(90deg, #0284c7, #00e5ff); border-radius: 999px; }
+.sb-bar-fill-crimson { height: 100%; background: linear-gradient(90deg, #be123c, #ff2e55); border-radius: 999px; }
+.sb-bar-fill-amber   { height: 100%; background: linear-gradient(90deg, #d97706, #fbbf24); border-radius: 999px; }
+.sb-bar-fill-emerald { height: 100%; background: linear-gradient(90deg, #059669, #34d399); border-radius: 999px; }
+.sb-bar-fill-violet  { height: 100%; background: linear-gradient(90deg, #6d28d9, #a78bfa); border-radius: 999px; }
+
+/* AI SOC Agent Terminal Box */
+.sb-agent-panel {
+  background: linear-gradient(160deg, #090e1c 0%, #110c1c 100%);
+  border: 1px solid rgba(255, 46, 85, 0.42);
+  border-radius: 13px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+.sb-playbook-step {
+  background: rgba(15, 23, 42, 0.85);
+  border-left: 3px solid var(--danger-crimson);
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.83rem;
+}
+
+/* Sub-Tabs */
+.nav-tabs {
+  background: #0a101e;
+  border: 1px solid var(--border-panel) !important;
+  border-radius: 11px;
+  padding: 4px 8px 0 8px;
+  margin-bottom: 16px;
+}
+.nav-tabs .nav-link {
+  color: var(--text-muted) !important;
+  font-weight: 600;
+  border: none !important;
+  border-bottom: 3px solid transparent !important;
+  padding: 10px 18px;
+  font-size: 0.88rem;
+}
+.nav-tabs .nav-link:hover { color: #ffffff !important; }
+.nav-tabs .nav-link.active {
+  background: transparent !important;
+  color: var(--danger-crimson) !important;
+  border-bottom: 3px solid var(--danger-crimson) !important;
+}
+
+/* Dark Form Controls */
+.form-control, .form-select {
+  background-color: #080d18 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #263452 !important;
+  border-radius: 8px !important;
+  font-size: 0.86rem !important;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--danger-crimson) !important;
+  box-shadow: 0 0 0 0.15rem rgba(255, 46, 85, 0.25) !important;
+}
+
+/* Dark DataTable */
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td,
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+  background-color: #0c1220 !important;
+  color: #dbe4f0 !important;
+  border-color: #1b2740 !important;
+  font-size: 12.2px !important;
+}
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+  background-color: #131d33 !important;
+  color: #38bdf8 !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  font-size: 11px !important;
+  letter-spacing: 0.04em;
+}
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner input {
+  color: #f8fafc !important;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #060911; }
+::-webkit-scrollbar-thumb { background: #1e2d4a; border-radius: 4px; }
+
+
+/* Live Pulsing Cyber-Attack Alert Banner (v4) */
+@keyframes sbDangerPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 46, 85, 0.65); border-color: #ff2e55; }
+  50%  { box-shadow: 0 0 28px 6px rgba(255, 46, 85, 0.38); border-color: #ff758f; }
+  100% { box-shadow: 0 0 0 0 rgba(255, 46, 85, 0.65); border-color: #ff2e55; }
+}
+
+.sb-alert-banner-danger {
+  background: linear-gradient(90deg, rgba(190, 18, 60, 0.35) 0%, rgba(15, 23, 42, 0.95) 60%, rgba(190, 18, 60, 0.28) 100%);
+  border: 2px solid #ff2e55;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  animation: sbDangerPulse 1.5s infinite;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sb-alert-banner-blocked {
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.25) 0%, rgba(15, 23, 42, 0.95) 65%, rgba(0, 229, 255, 0.16) 100%);
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sb-alert-banner-safe {
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.14) 0%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid #00e5ff;
+  border-radius: 12px;
+  padding: 10px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* 5-Step AI Agent Interception Timeline */
+.sb-timeline-step {
+  background: rgba(12, 18, 32, 0.9);
+  border: 1px solid #1e2d4a;
+  border-left: 4px solid #00e5ff;
+  border-radius: 0 10px 10px 0;
+  padding: 9px 13px;
+  margin-bottom: 8px;
+  font-size: 0.84rem;
+}
+.sb-timeline-threat  { border-left-color: #ff2e55; background: rgba(255, 46, 85, 0.09); }
+.sb-timeline-blocked { border-left-color: #10b981; background: rgba(16, 185, 129, 0.12); }
+.sb-timeline-pending { border-left-color: #f59e0b; background: rgba(245, 158, 11, 0.12); }
+
+/* Operation Verdict Stamp */
+.sb-stamp-blocked {
+  border: 2px solid #10b981;
+  background: rgba(16, 185, 129, 0.14);
+  color: #34d399;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-align: center;
+  font-size: 0.95rem;
+}
+.sb-stamp-pending {
+  border: 2px solid #ff2e55;
+  background: rgba(255, 46, 85, 0.18);
+  color: #ff6b81;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-align: center;
+  font-size: 0.95rem;
+  animation: sbDangerPulse 1.4s infinite;
+}
+
+
+/* Auto-Pilot Live Pulsing Button */
+@keyframes sbAutoPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70%  { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.sb-autopilot-on {
+  background: linear-gradient(90deg, #059669, #10b981) !important;
+  border-color: #34d399 !important;
+  color: #022c22 !important;
+  font-weight: 800 !important;
+  animation: sbAutoPulse 1.8s infinite;
+}
+
+/* Floating Talking AI SOC Voice Copilot Drawer (Bottom-Right) */
+.sb-chat-drawer {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 410px;
+  max-width: calc(100vw - 32px);
+  background: linear-gradient(165deg, #090e1c 0%, #101426 65%, #160c1a 100%);
+  border: 1.5px solid rgba(0, 229, 255, 0.55);
+  border-radius: 16px;
+  box-shadow: 0 16px 46px rgba(0, 0, 0, 0.78), 0 0 22px rgba(0, 229, 255, 0.16);
+  z-index: 2000;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.sb-chat-header {
+  background: linear-gradient(90deg, #0d1629 0%, #1d1024 100%);
+  border-bottom: 1px solid #1e2d4a;
+  padding: 11px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sb-chat-messages {
+  max-height: 310px;
+  min-height: 220px;
+  overflow-y: auto;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sb-chat-bubble-bot {
+  align-self: flex-start;
+  max-width: 92%;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid #243656;
+  border-left: 3px solid #00e5ff;
+  border-radius: 4px 12px 12px 12px;
+  padding: 9px 11px;
+  font-size: 0.81rem;
+  color: #e2e8f0;
+  line-height: 1.42;
+}
+
+.sb-chat-bubble-alert {
+  align-self: flex-start;
+  max-width: 94%;
+  background: rgba(190, 18, 60, 0.18);
+  border: 1px solid rgba(255, 46, 85, 0.55);
+  border-left: 3px solid #ff2e55;
+  border-radius: 4px 12px 12px 12px;
+  padding: 9px 11px;
+  font-size: 0.81rem;
+  color: #ffe4e6;
+  line-height: 1.42;
+}
+
+.sb-chat-bubble-user {
+  align-self: flex-end;
+  max-width: 85%;
+  background: rgba(0, 229, 255, 0.16);
+  border: 1px solid rgba(0, 229, 255, 0.45);
+  border-radius: 12px 12px 4px 12px;
+  padding: 8px 11px;
+  font-size: 0.81rem;
+  color: #f8fafc;
+}
+
+.sb-chat-quickbar {
+  padding: 6px 12px;
+  border-top: 1px solid #17233b;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  background: rgba(7, 11, 20, 0.75);
+}
+
+.sb-chat-chip {
+  font-size: 0.70rem !important;
+  padding: 2px 8px !important;
+  border-radius: 999px !important;
+}
+
+.sb-chat-footer {
+  padding: 10px 12px;
+  border-top: 1px solid #1e2d4a;
+  background: #070b14;
+}
+
+
+/* Fixed-Height Slim Live Status Ticker (Zero Layout Shift / Zero Jump!) */
+.sb-ticker-slot {
+  min-height: 48px;
+  margin-bottom: 12px;
+}
+
+.sb-alert-banner-idle {
+  background: linear-gradient(90deg, rgba(12, 18, 32, 0.96) 0%, rgba(15, 23, 42, 0.96) 100%);
+  border: 1px solid #1b2740;
+  border-left: 4px solid #00e5ff;
+  border-radius: 10px;
+  padding: 9px 16px;
+  min-height: 46px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  transition: all 0.25s ease;
+}
+
+.sb-alert-banner-danger,
+.sb-alert-banner-blocked,
+.sb-alert-banner-safe {
+  padding: 9px 16px !important;
+  min-height: 46px !important;
+  margin-bottom: 0 !important;
+  border-radius: 10px !important;
+  transition: all 0.25s ease;
+}
+
+/* Smooth Spotlight Border Transition without Re-Mounting Card */
+.sb-card {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Floating Compact Chat Launcher Pill (Bottom-Right when drawer is closed) */
+.sb-chat-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 20px;
+  z-index: 1990;
+  border-radius: 999px !important;
+  padding: 10px 18px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em;
+  background: linear-gradient(135deg, #0284c7, #00e5ff) !important;
+  color: #04111f !important;
+  border: 1px solid #67e8f9 !important;
+  box-shadow: 0 8px 26px rgba(0, 229, 255, 0.35);
+}
+
+.sb-chat-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 229, 255, 0.5);
+}
+
+
+/* Structured Forensic Analysis Card inside AI SOC Voice Copilot (v9) */
+.sb-forensic-card {
+  background: rgba(8, 13, 24, 0.96);
+  border: 1px solid rgba(0, 229, 255, 0.38);
+  border-left: 3px solid #ff2e55;
+  border-radius: 10px;
+  padding: 10px 11px;
+  margin-top: 6px;
+  font-size: 0.77rem;
+  line-height: 1.42;
+}
+.sb-forensic-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 6px;
+  font-weight: 800;
+  color: #f8fafc;
+}
+.sb-forensic-sec {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(30, 45, 74, 0.85);
+}
+.sb-forensic-label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #38bdf8;
+  margin-bottom: 2px;
+}
+.sb-forensic-list {
+  margin: 2px 0 0 0;
+  padding-left: 16px;
+  color: #e2e8f0;
+}
+.sb-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}

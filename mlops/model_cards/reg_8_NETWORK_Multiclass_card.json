@@ -1,0 +1,18 @@
+{
+  "registry_id": 8,
+  "domain": "NETWORK",
+  "task_name": "Multiclass",
+  "model_name": "LightGBM_Multiclass",
+  "model_version": "lsnm2024_v1",
+  "alias": "champion",
+  "score_type": "Probability",
+  "frozen_threshold": 0.0625,
+  "alt_threshold": null,
+  "feature_count": 46,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\network\\network_multiclass_best_pipeline_v1.joblib",
+  "artifact_sha256": "2d06f7db23bf8c5efeaca068e12d80b11b530cbce843617e0f9a790a1c10d6dd",
+  "matched_eval_splits": [
+    "Final Test"
+  ]
+}

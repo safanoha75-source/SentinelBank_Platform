@@ -1,0 +1,19 @@
+{
+  "registry_id": 2,
+  "domain": "FRAUD",
+  "task_name": "PreTx_Sender10",
+  "model_name": "LGBM Sender-Only (10)",
+  "model_version": "paysim_v1",
+  "alias": "companion",
+  "score_type": "RAW_SCORE_UNCALIBRATED",
+  "frozen_threshold": 1.7078754487144487,
+  "alt_threshold": null,
+  "feature_count": 10,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_sender_10_v1.txt",
+  "artifact_sha256": "8c8a4aaad24c3a1554ed584a3deeef623611dd6cad383e4fdff5298301f9a3bb",
+  "matched_eval_splits": [
+    "Validation",
+    "Final Test"
+  ]
+}

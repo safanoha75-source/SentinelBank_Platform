@@ -1,0 +1,137 @@
+{
+  "generated_at_utc": "2026-12-07T10:01:11.565159+00:00",
+  "project_root": "D:\\SentinelBank_Platform",
+  "domains": {
+    "sqli": {
+      "domain": "SQLI",
+      "path": "D:\\SentinelBank_Platform\\data\\raw\\sqli\\SQLI_Dataset.csv",
+      "size_bytes": 2426833,
+      "sha256": "47c62d0e4feddaa56132ce459cf5bbc8d170427212b01208ab784fce0d21ed03",
+      "rows": 47463,
+      "columns_total": 19,
+      "feature_count": 18,
+      "label_column": "label",
+      "missing_cells": 0,
+      "exact_duplicate_rows": 14411,
+      "unique_feature_groups": 33019,
+      "conflicting_label_groups": 33,
+      "conflicting_label_rows": 1007,
+      "class_distribution": {
+        "0": 25799,
+        "1": 21664
+      },
+      "columns_with_spaces_or_typos": [
+        "no_special _char",
+        "no_single_ qout",
+        "no_double_ qout",
+        "whit_ space",
+        "no_logical _operat",
+        "no_null Value in the SQL Query"
+      ],
+      "schema_columns": [
+        "no_letter",
+        "no_digit",
+        "no_special _char",
+        "no_keyword",
+        "length",
+        "entropy",
+        "no_semicolon",
+        "no_single_ qout",
+        "no_double_ qout",
+        "no_percentage",
+        "whit_ space",
+        "no_punctuation",
+        "no_logical _operat",
+        "no_operat",
+        "no_or",
+        "no_and",
+        "no_comment",
+        "no_null Value in the SQL Query",
+        "label"
+      ],
+      "elapsed_sec": 0.23
+    },
+    "paysim": {
+      "domain": "PAYSIM",
+      "path": "D:\\SentinelBank_Platform\\data\\raw\\paysim\\PS_20174392719_1491204439457_log.csv",
+      "size_bytes": 493534783,
+      "sha256": "16910f90577b0d981bf8ff289714510bb89bc71bff7d3f220f024e287e4eea6b",
+      "rows": 6362620,
+      "total_fraud": 8213,
+      "overall_fraud_rate_pct": 0.1291,
+      "columns_total": 11,
+      "schema_columns": [
+        "step",
+        "type",
+        "amount",
+        "nameOrig",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "nameDest",
+        "oldbalanceDest",
+        "newbalanceDest",
+        "isFraud",
+        "isFlaggedFraud"
+      ],
+      "chronological_splits": {
+        "train_1_520": {
+          "rows": 6082007,
+          "fraud": 5781,
+          "fraud_rate_pct": 0.0951
+        },
+        "val_521_631": {
+          "rows": 191147,
+          "fraud": 1180,
+          "fraud_rate_pct": 0.6173
+        },
+        "test_632_plus": {
+          "rows": 89466,
+          "fraud": 1252,
+          "fraud_rate_pct": 1.3994
+        }
+      },
+      "rows_by_type": {
+        "PAYMENT": 2151495,
+        "CASH_OUT": 2237500,
+        "CASH_IN": 1399284,
+        "TRANSFER": 532909,
+        "DEBIT": 41432
+      },
+      "fraud_by_type": {
+        "CASH_OUT": 4116,
+        "TRANSFER": 4097,
+        "CASH_IN": 0,
+        "DEBIT": 0,
+        "PAYMENT": 0
+      },
+      "elapsed_sec": 3.45
+    },
+    "lsnm2024": {
+      "domain": "NETWORK_LSNM2024",
+      "path": "D:\\SentinelBank_Platform\\data\\raw\\lsnm2024\\LSNM2024 Dataset.zip",
+      "size_bytes": 223508263,
+      "sha256": "f8213ac5df47370137b17e9027e10a8b18a52984724ceaa0ccb97b668e5eb254",
+      "zip_integrity": "PASSED",
+      "csv_file_count": 21,
+      "pcap_file_count": 2,
+      "pcap_files_excluded_from_csv_counts": [
+        "Dataset-Ready (Use This)/Malicious/Exploiting FTP/FTP-EXP1.pcap",
+        "Dataset-Ready (Use This)/Malicious/DOS/DOS.pcap"
+      ],
+      "verified_csv_rows": 4543916,
+      "normal_rows": 1259470,
+      "attack_rows": 3284446,
+      "attack_share_pct": 72.28,
+      "union_column_count": 62,
+      "common_column_count": 59,
+      "varying_columns": [
+        "deltatime",
+        "frame number",
+        "label"
+      ],
+      "files_with_explicit_label_col": 4,
+      "manifest_csv": "D:\\SentinelBank_Platform\\data\\metadata\\lsnm2024_csv_manifest.csv",
+      "elapsed_sec": 35.43
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-12-08T05:43:07.165136+00:00",
+  "sql_server_status": "VERIFIED",
+  "sqlite_mirror_path": "D:\\SentinelBank_Platform\\data\\processed\\sentinelbank_analytics.db",
+  "registry_rows": 8,
+  "metric_rows": 26,
+  "domain_summary": [
+    {
+      "DatasetDomain": "FRAUD",
+      "TaskName": "PostTx_Full11",
+      "ModelName": "LGBM Post-Tx Full (11)",
+      "EvaluatedRecords": 89466,
+      "ActualPositives": 1252,
+      "PredictedPositives": 1251,
+      "TruePositives": 1251,
+      "FalsePositives": 0,
+      "FalseNegatives": 1,
+      "TrueNegatives": 88214
+    },
+    {
+      "DatasetDomain": "NETWORK",
+      "TaskName": "Multiclass",
+      "ModelName": "LightGBM_Multiclass",
+      "EvaluatedRecords": 1185,
+      "ActualPositives": 1005,
+      "PredictedPositives": 1005,
+      "TruePositives": 1004,
+      "FalsePositives": 1,
+      "FalseNegatives": 1,
+      "TrueNegatives": 179
+    },
+    {
+      "DatasetDomain": "SQLI",
+      "TaskName": "Binary",
+      "ModelName": "LightGBM",
+      "EvaluatedRecords": 9493,
+      "ActualPositives": 4333,
+      "PredictedPositives": 4341,
+      "TruePositives": 4316,
+      "FalsePositives": 25,
+      "FalseNegatives": 17,
+      "TrueNegatives": 5135
+    }
+  ],
+  "server": "localhost",
+  "driver": "ODBC Driver 18 for SQL Server",
+  "database": "SentinelBankDB",
+  "table_row_counts": {
+    "sec.SqliPredictions": 9493,
+    "sec.FraudPredictions": 268398,
+    "sec.NetworkPredictions": 2370
+  },
+  "unified_view_total_rows": 100144,
+  "unified_alert_center_rows": 6597,
+  "missed_detections_rows": 19,
+  "elapsed_sec": 22.21
+}

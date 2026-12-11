@@ -1,0 +1,19 @@
+{
+  "registry_id": 6,
+  "domain": "FRAUD",
+  "task_name": "Ablation_NoBalance6",
+  "model_name": "LGBM No-Balance (6)",
+  "model_version": "paysim_v1",
+  "alias": "companion",
+  "score_type": "RAW_SCORE_UNCALIBRATED",
+  "frozen_threshold": 1.8537980447405138,
+  "alt_threshold": null,
+  "feature_count": 6,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\paysim\\paysim_lgbm_no_balance_6_v1.txt",
+  "artifact_sha256": "d3eab4dc0177fca946fa55a3948221c26c87e30a6d5a94806946a9e545d735ec",
+  "matched_eval_splits": [
+    "Validation",
+    "Final Test"
+  ]
+}

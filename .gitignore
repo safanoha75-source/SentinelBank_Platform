@@ -1,0 +1,33 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+models/
+outputs/predictions/
+logs/
+.ipynb_checkpoints/
+# --- Secrets (NEVER push) ---
+.env.*
+!.env.example
+# --- Python & Virtual Envs ---
+.venv/
+venv/
+*.py[cod]
+.pytest_cache/
+# --- Logs, Backups & Local Runtime Data ---
+*.log
+*.bak
+data/processed/*.db
+data/processed/*.db-shm
+data/processed/*.db-wal
+*.parquet
+mlflow_data/
+mlruns/
+mlartifacts/
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,388 @@
+{
+  "domain": "NETWORK_LSNM2024",
+  "raw_zip": "D:\\SentinelBank_Platform\\data\\raw\\lsnm2024\\LSNM2024 Dataset.zip",
+  "raw_sha256": "f8213ac5df47370137b17e9027e10a8b18a52984724ceaa0ccb97b668e5eb254",
+  "window_size": 100,
+  "feature_count": 46,
+  "excluded_identity_fields": [
+    "Source",
+    "Destination",
+    "IP Source",
+    "IP Destination",
+    "MAC addresses",
+    "No.",
+    "Time",
+    "Cookies",
+    "Host"
+  ],
+  "features": [
+    {
+      "feature_name": "frame_len_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 449.4821,
+      "std": 548.8433
+    },
+    {
+      "feature_name": "ip_len_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 298,
+      "mean": 458.8462,
+      "std": 560.7403
+    },
+    {
+      "feature_name": "ip_ttl_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 298,
+      "mean": 65.6518,
+      "std": 9.2412
+    },
+    {
+      "feature_name": "ip_flags_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 298,
+      "mean": 44.2695,
+      "std": 26.1252
+    },
+    {
+      "feature_name": "ip_protocol_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 5924,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature_name": "eth_type_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 5924,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature_name": "frame_depth_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 3.3667,
+      "std": 0.45
+    },
+    {
+      "feature_name": "protocol_code_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 1.2866,
+      "std": 1.1112
+    },
+    {
+      "feature_name": "tcp_flags_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 1200,
+      "mean": 151.3077,
+      "std": 516.8896
+    },
+    {
+      "feature_name": "tcp_syn_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.1284,
+      "std": 0.1547
+    },
+    {
+      "feature_name": "tcp_ack_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.688,
+      "std": 0.3752
+    },
+    {
+      "feature_name": "tcp_fin_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0734,
+      "std": 0.0924
+    },
+    {
+      "feature_name": "tcp_rst_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0579,
+      "std": 0.151
+    },
+    {
+      "feature_name": "tcp_window_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 1200,
+      "mean": 44451.0938,
+      "std": 66092.1094
+    },
+    {
+      "feature_name": "tcp_len_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 1200,
+      "mean": 391.3625,
+      "std": 594.5958
+    },
+    {
+      "feature_name": "udp_len_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 4792,
+      "mean": 69.4998,
+      "std": 43.9022
+    },
+    {
+      "feature_name": "icmp_type_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 5014,
+      "mean": 1.022,
+      "std": 1.4226
+    },
+    {
+      "feature_name": "dst_port_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 898,
+      "mean": 21384.3125,
+      "std": 8940.4062
+    },
+    {
+      "feature_name": "src_port_well_known_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.3268,
+      "std": 0.243
+    },
+    {
+      "feature_name": "arp_request_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0507,
+      "std": 0.2183
+    },
+    {
+      "feature_name": "arp_reply_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0002,
+      "std": 0.0018
+    },
+    {
+      "feature_name": "has_http_req_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0494,
+      "std": 0.0835
+    },
+    {
+      "feature_name": "http_post_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0004,
+      "std": 0.0046
+    },
+    {
+      "feature_name": "http_resp_code_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 3530,
+      "mean": 271.2758,
+      "std": 85.4787
+    },
+    {
+      "feature_name": "uri_len_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 1.454,
+      "std": 3.0481
+    },
+    {
+      "feature_name": "uri_special_chars_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.028,
+      "std": 0.1916
+    },
+    {
+      "feature_name": "uri_sql_pattern_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0012,
+      "std": 0.0076
+    },
+    {
+      "feature_name": "uri_xss_pattern_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0,
+      "std": 0.0003
+    },
+    {
+      "feature_name": "delta_time_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 5024,
+      "mean": 0.0647,
+      "std": 0.0878
+    },
+    {
+      "feature_name": "delta_mean_w_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 5024,
+      "mean": 0.0646,
+      "std": 0.0848
+    },
+    {
+      "feature_name": "unique_src_ip_w_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 4.4804,
+      "std": 10.5188
+    },
+    {
+      "feature_name": "unique_dst_ip_w_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 3.2126,
+      "std": 5.1138
+    },
+    {
+      "feature_name": "unique_dst_port_w_mean",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 9.9346,
+      "std": 8.7997
+    },
+    {
+      "feature_name": "frame_len_std",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 527.4495,
+      "std": 958.5748
+    },
+    {
+      "feature_name": "ip_ttl_std",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 300,
+      "mean": 2.1436,
+      "std": 7.0132
+    },
+    {
+      "feature_name": "delta_time_std",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 5024,
+      "mean": 0.2495,
+      "std": 0.2993
+    },
+    {
+      "feature_name": "unique_src_ip_w_max",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 4.5358,
+      "std": 10.5214
+    },
+    {
+      "feature_name": "unique_dst_ip_w_max",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 3.4465,
+      "std": 5.9286
+    },
+    {
+      "feature_name": "unique_dst_port_w_max",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 11.6548,
+      "std": 10.4879
+    },
+    {
+      "feature_name": "frame_len_max",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 2402.2771,
+      "std": 5674.8872
+    },
+    {
+      "feature_name": "tcp_syn_sum",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 12.8385,
+      "std": 15.4677
+    },
+    {
+      "feature_name": "tcp_rst_sum",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 5.7876,
+      "std": 15.0981
+    },
+    {
+      "feature_name": "arp_request_sum",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 5.067,
+      "std": 21.8339
+    },
+    {
+      "feature_name": "arp_reply_sum",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0245,
+      "std": 0.1779
+    },
+    {
+      "feature_name": "uri_sql_pattern_sum",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.1177,
+      "std": 0.7624
+    },
+    {
+      "feature_name": "uri_xss_pattern_sum",
+      "aggregation_level": "100_packet_window",
+      "dtype": "float32",
+      "missing_count": 0,
+      "mean": 0.0007,
+      "std": 0.026
+    }
+  ]
+}

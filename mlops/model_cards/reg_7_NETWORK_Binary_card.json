@@ -1,0 +1,20 @@
+{
+  "registry_id": 7,
+  "domain": "NETWORK",
+  "task_name": "Binary",
+  "model_name": "RandomForest",
+  "model_version": "lsnm2024_v1",
+  "alias": "champion",
+  "score_type": "Probability",
+  "frozen_threshold": 0.5391314311137592,
+  "alt_threshold": 0.5391314311137592,
+  "feature_count": 46,
+  "reload_parity": "PASSED",
+  "artifact_path": "D:\\SentinelBank_Platform\\models\\network\\network_binary_best_pipeline_v1.joblib",
+  "artifact_sha256": "a960312b4ac04b6c5e202c7b52078f9fe5cad9c2424ce23249ba1572586f164f",
+  "matched_eval_splits": [
+    "Final Test (Max-F1)",
+    "Final Test (Low-FPR)",
+    "Validation"
+  ]
+}
