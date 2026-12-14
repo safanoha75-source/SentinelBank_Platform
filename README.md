@@ -207,7 +207,7 @@ flowchart LR
 
 1. **Clone the repository & create your local `.env`:**
    ```bash
-   git clone [https://github.com/safanoha75-source/SentinelBank_Platform.git](https://github.com/safanoha75-source/SentinelBank_Platform.git)
+   git clone https://github.com/safanoha75-source/SentinelBank_Platform.git
    cd SentinelBank_Platform
    cp .env.example .env
    ```
